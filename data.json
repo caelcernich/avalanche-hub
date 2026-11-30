@@ -224,7 +224,7 @@
         "instagram": "https://www.instagram.com/ottawasenators",
         "x": "https://twitter.com/Senators"
       },
-      "elo": 1522,
+      "elo": 1528,
       "venue": "Canadian Tire Centre",
       "venueCity": "Ottawa, ON"
     },
@@ -2507,7 +2507,7 @@
     "notes": "Elo ratings are seeded from final 2025-26 standings and preseason reporting. Home advantage worth ~40 Elo points (roughly a league-average home team beats a league-average road team ~55% of the time). Injury and goalie adjustments are applied at prediction time, not baked into the stored base rating, so they stay visible in the breakdown. Ratings recalculate after each result is logged."
   },
   "meta": {
-    "lastRefreshed": "2026-11-30T07:57:27.626Z",
+    "lastRefreshed": "2026-11-30T21:15:11.355Z",
     "refreshedBy": "Automated hourly job (api-web.nhle.com)",
     "season": "2026-27",
     "note": "Schedule, scores, standings-based Elo and roster refresh automatically every hour from the NHL's public API. Injuries and news are hand-maintained in data.json — this job never overwrites them."
