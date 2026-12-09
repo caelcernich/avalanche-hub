@@ -43,7 +43,7 @@
         "Central Division Champions"
       ]
     },
-    "elo": 1515
+    "elo": 1527
   },
   "opponents": {
     "LA": {
@@ -70,7 +70,7 @@
         "instagram": "https://www.instagram.com/stlouisblues",
         "x": "https://twitter.com/StLouisBlues"
       },
-      "elo": 1521,
+      "elo": 1509,
       "venue": "Enterprise Center",
       "venueCity": "St. Louis, MO"
     },
@@ -378,7 +378,7 @@
         "instagram": "https://www.instagram.com/seattlekraken",
         "x": "https://twitter.com/SeattleKraken"
       },
-      "elo": 1488,
+      "elo": 1491,
       "venue": "Climate Pledge Arena",
       "venueCity": "Seattle, WA"
     },
@@ -484,18 +484,6 @@
   "roster": {
     "players": [
       {
-        "num": 34,
-        "name": "Adam Beckman",
-        "pos": "L",
-        "shot": "L",
-        "ht": "6-2",
-        "wt": 192,
-        "age": 25,
-        "birthplace": "Saskatoon, SK",
-        "status": "Healthy",
-        "note": ""
-      },
-      {
         "num": 13,
         "name": "T.J. Hughes",
         "pos": "R",
@@ -578,18 +566,6 @@
         "birthplace": "Halifax, NS",
         "status": "Healthy",
         "note": "Alternate captain"
-      },
-      {
-        "num": 16,
-        "name": "Taylor Makar",
-        "pos": "L",
-        "shot": "L",
-        "ht": "6-3",
-        "wt": 190,
-        "age": 25,
-        "birthplace": "Calgary, AB",
-        "status": "Healthy",
-        "note": ""
       },
       {
         "num": 88,
@@ -766,7 +742,7 @@
         "shot": "L",
         "ht": "6-4",
         "wt": 225,
-        "age": 29,
+        "age": 30,
         "birthplace": "Thunder Bay, ON",
         "status": "Healthy",
         "note": ""
@@ -2559,7 +2535,7 @@
     "notes": "Elo ratings are seeded from final 2025-26 standings and preseason reporting. Home advantage worth ~40 Elo points (roughly a league-average home team beats a league-average road team ~55% of the time). Injury and goalie adjustments are applied at prediction time, not baked into the stored base rating, so they stay visible in the breakdown. Ratings recalculate after each result is logged."
   },
   "meta": {
-    "lastRefreshed": "2026-12-09T05:34:01.500Z",
+    "lastRefreshed": "2026-12-09T20:37:59.733Z",
     "refreshedBy": "Automated hourly job (api-web.nhle.com)",
     "season": "2026-27",
     "note": "Schedule, scores, standings-based Elo and roster refresh automatically every hour from the NHL's public API. Injuries and news are hand-maintained in data.json — this job never overwrites them."
