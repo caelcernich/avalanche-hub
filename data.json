@@ -196,7 +196,7 @@
         "instagram": "https://www.instagram.com/predsnhl",
         "x": "https://twitter.com/PredsNHL"
       },
-      "elo": 1506,
+      "elo": 1512,
       "venue": "Bridgestone Arena",
       "venueCity": "Nashville, TN"
     },
@@ -252,7 +252,7 @@
         "instagram": "https://www.instagram.com/utahmammoth",
         "x": "https://twitter.com/UtahMammoth"
       },
-      "elo": 1500,
+      "elo": 1506,
       "venue": "Delta Center",
       "venueCity": "Salt Lake City, UT"
     },
@@ -492,6 +492,18 @@
         "wt": 185,
         "age": 25,
         "birthplace": "Hamilton, ON",
+        "status": "Healthy",
+        "note": ""
+      },
+      {
+        "num": 55,
+        "name": "Maros Jedlicka",
+        "pos": "C",
+        "shot": "L",
+        "ht": "6-2",
+        "wt": 194,
+        "age": 24,
+        "birthplace": "Trnava",
         "status": "Healthy",
         "note": ""
       },
@@ -2535,7 +2547,7 @@
     "notes": "Elo ratings are seeded from final 2025-26 standings and preseason reporting. Home advantage worth ~40 Elo points (roughly a league-average home team beats a league-average road team ~55% of the time). Injury and goalie adjustments are applied at prediction time, not baked into the stored base rating, so they stay visible in the breakdown. Ratings recalculate after each result is logged."
   },
   "meta": {
-    "lastRefreshed": "2026-12-11T03:17:42.298Z",
+    "lastRefreshed": "2026-12-11T20:42:47.705Z",
     "refreshedBy": "Automated hourly job (api-web.nhle.com)",
     "season": "2026-27",
     "note": "Schedule, scores, standings-based Elo and roster refresh automatically every hour from the NHL's public API. Injuries and news are hand-maintained in data.json — this job never overwrites them."
